@@ -1,0 +1,19 @@
+@Base=http://localhost:9979
+
+### REGISTER
+POST {{Base}}/register
+Content-Type: application/json
+
+{
+    "email":"sidikwisnuu",
+    "password":"12345678"
+}
+
+### LOGIN
+POST {{Base}}/login
+Content-Type: application/json
+
+{
+    "email":"sidikwisnuu",
+    "password":"12345678"
+}
